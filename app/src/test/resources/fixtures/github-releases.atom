@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/NineTailsFlip/w9/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/NineTailsFlip/w9/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/NineTailsFlip/w9/releases.atom"/>
+  <title>Release notes from w9</title>
+  <updated>2026-11-30T00:31:36Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1477196038/v0.1.0</id>
+    <updated>2026-11-30T00:42:15Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/NineTailsFlip/w9/releases/tag/v0.1.0"/>
+    <title>W9 0.1.0</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a href=&quot;https://github.com/NineTailsFlip/w9/commits/v0.1.0&quot;&gt;https://github.com/NineTailsFlip/w9/commits/v0.1.0&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

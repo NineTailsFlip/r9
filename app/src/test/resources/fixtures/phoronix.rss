@@ -1,0 +1,265 @@
+<?xml version="1.0"?>
+	<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	 <channel>
+		<title>Phoronix</title>
+		<link>https://www.phoronix.com/</link>
+		<description>Linux Hardware Reviews, Performance Benchmarks &amp; Open-Source / Free Software News</description>
+		<language>en-us</language>
+	  <item>
+   <title>Steam On Linux Use Back Above 4% During November 2026</title>
+   <link>https://www.phoronix.com/news/Steam-Survey-November-2026</link>
+   <guid>https://www.phoronix.com/news/Steam-Survey-November-2026</guid>
+   <description>Steam on Linux during October 2026 was just under 4% after hovering around the 3% range the past number of months. The Steam Survey results for November 2026 were published tonight and Linux has returned back above 4%...</description>
+   <pubDate>Tue, 01 Dec 2026 20:21:57 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>NVIDIA 620.85.02 Linux Driver Brings More &quot;Minor Bug Fixes &amp; Improvements&quot;</title>
+   <link>https://www.phoronix.com/news/NVIDIA-620.85.02-Linux</link>
+   <guid>https://www.phoronix.com/news/NVIDIA-620.85.02-Linux</guid>
+   <description>NVIDIA is out today with their newest stable bug-fix release for their latest NVIDIA R620 Linux driver release branch...</description>
+   <pubDate>Tue, 01 Dec 2026 20:15:30 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Debian Expands Its AI Inference Portal</title>
+   <link>https://www.phoronix.com/news/Debian-Expands-Inference-Portal</link>
+   <guid>https://www.phoronix.com/news/Debian-Expands-Inference-Portal</guid>
+   <description>Back in September the Debian Inference Portal was announced for providing free AI/LLM inferencing to registered Debian developers. The Debian Inference Portal is now expanded with another sponsor onboard to offer additional inference capacity to Debian developers and maintainers...</description>
+   <pubDate>Tue, 01 Dec 2026 16:43:04 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>KDE Linux Improves Its /etc Handling</title>
+   <link>https://www.phoronix.com/news/KDE-Linux-Improves-etc</link>
+   <guid>https://www.phoronix.com/news/KDE-Linux-Improves-etc</guid>
+   <description>KDE Linux as the in-house distribution of the KDE project has overhauled its /etc so now it should be more robust...</description>
+   <pubDate>Tue, 01 Dec 2026 14:21:02 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements</title>
+   <link>https://www.phoronix.com/news/COSMIC-Epoch-1.12</link>
+   <guid>https://www.phoronix.com/news/COSMIC-Epoch-1.12</guid>
+   <description>Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment...</description>
+   <pubDate>Tue, 01 Dec 2026 12:49:10 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux</title>
+   <link>https://www.phoronix.com/review/dell-xps-14-omarchy</link>
+   <guid>https://www.phoronix.com/review/dell-xps-14-omarchy</guid>
+   <description>In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake, new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware with usable &quot;day one&quot; support. Given Dell&#039;s announcement from earlier this year, I decided to try out Omarchy on the XPS 14 Panther Lake laptop.</description>
+   <pubDate>Tue, 01 Dec 2026 11:27:41 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux 7.5 To Introduce An In-Kernel QUIC Implementation</title>
+   <link>https://www.phoronix.com/news/Linux-7.5-Networking-QUIC</link>
+   <guid>https://www.phoronix.com/news/Linux-7.5-Networking-QUIC</guid>
+   <description>A very exciting feature addition to look forward to with the upcoming Linux 7.5 kernel cycle is the addition of a kernel implementation of QUIC as the modern transport layer network protocol designed for lower latency and greater performance over traditional TCP while also being encrypted by default...</description>
+   <pubDate>Tue, 01 Dec 2026 09:16:40 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems</title>
+   <link>https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark</link>
+   <guid>https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark</guid>
+   <description>Similar to the Ubuntu Concept ISOs released by Canonical for getting Ubuntu Linux running well on Qualcomm Snapdragon X laptops, they have now released an Ubuntu Concept image as a specialized variant for running on NVIDIA RTX Spark systems...</description>
+   <pubDate>Tue, 01 Dec 2026 09:01:17 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>NVIDIA&#039;s CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels</title>
+   <link>https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5</link>
+   <guid>https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5</guid>
+   <description>One of the great open-source projects out of NVIDIA this year has been CUDA-Oxide as their experimental Rust to CUDA compiler. Out today is CUDA-Oxide 0.5 with preview support for provably safe GPU kernels...</description>
+   <pubDate>Tue, 01 Dec 2026 08:09:18 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux 5.10 LTS &amp; 5.15 LTS Kernels Reach End Of Life</title>
+   <link>https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL</link>
+   <guid>https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL</guid>
+   <description>The Linux 5.10 kernel that was the Long Term Support (LTS) kernel version for 2020 and the Linux 5.15 kernel as the 2021 LTS versions are now both end-of-life...</description>
+   <pubDate>Tue, 01 Dec 2026 06:30:36 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>New AVX2 Optimizations For SHA-512 Heading To Linux 7.5</title>
+   <link>https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2</link>
+   <guid>https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2</guid>
+   <description>The libcrypto code within the kernel is set to see some more performance optimizations on Linux 7.5 for all the AMD and Intel CPUs out there supporting Advanced Vector Extensions 2 (AVX2) and focused on the SHA-512 hashing performance...</description>
+   <pubDate>Tue, 01 Dec 2026 06:23:02 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux PCIe Initialization ~20% Faster At Boot With Pending Patch</title>
+   <link>https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG</link>
+   <guid>https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG</guid>
+   <description>Up to now the Linux kernel uses IO-based accesses for the first 256 bytes of configuration space with PCI Express, even when MMCONFIG is present that allows for mapping the PCIe device configuration space into memory so reads/writes can be done directly via memory accesses. The IO-based accesses are serialized while fortunately a patch is pending to use MMCONFIG to allow for faster PCIe initialization and in turn faster booting of the Linux kernel...</description>
+   <pubDate>Tue, 01 Dec 2026 06:13:01 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes</title>
+   <link>https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released</link>
+   <guid>https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released</guid>
+   <description>KDE Plasma 6.8.4 is out this morning as December's bug fix update for the Plasma 6.8 desktop...</description>
+   <pubDate>Tue, 01 Dec 2026 05:58:22 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Reminder: Black Friday Deal &amp; The Unfortunate Ad Network Situation This Year</title>
+   <link>https://www.phoronix.com/news/Black-Friday-Week-2026</link>
+   <guid>https://www.phoronix.com/news/Black-Friday-Week-2026</guid>
+   <description>To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing &quot;Black Friday&quot; special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news. Today (1 December) is the last day of the sale, so now is your last chance to join Phoronix Premium at a discounted rate...</description>
+   <pubDate>Tue, 01 Dec 2026 05:42:00 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>AMD EPYC 9006 Dominated November Along With Linux 7.4 Kernel Happenings</title>
+   <link>https://www.phoronix.com/news/November-2026-Highlights</link>
+   <guid>https://www.phoronix.com/news/November-2026-Highlights</guid>
+   <description>During the month of November on Phoronix were 276 original news articles along with 17 featured Linux hardware reviews / multi-page benchmark articles. On the hardware side winning the month hands down was the availability of the AMD EPYC 9006 SP7 processors with their incredible performance and first showcase of Zen 6. Meanwhile over on the software side continued to be a lot of open-source activities around AI and the ongoing Linux 7.4 kernel development...</description>
+   <pubDate>Mon, 30 Nov 2026 20:49:23 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Omarchy 4.6-rc2 Now Encrypts All New Installs &amp; Brings Gaming Optimizations</title>
+   <link>https://www.phoronix.com/news/Omarchy-4.6-rc2</link>
+   <guid>https://www.phoronix.com/news/Omarchy-4.6-rc2</guid>
+   <description>Following the Omarchy 4.6-RC1 release just days ago, Omarchy 4.6-RC2 is now available with another heap of improvements driven in part via AI...</description>
+   <pubDate>Mon, 30 Nov 2026 20:36:35 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux Patches Posted For Additional Snapdragon X2 HP EliteBook X G2q Laptops</title>
+   <link>https://www.phoronix.com/news/Linux-HP-EliteBook-X-G2q</link>
+   <guid>https://www.phoronix.com/news/Linux-HP-EliteBook-X-G2q</guid>
+   <description>The latest Qualcomm Snapdragon X2 powered laptops seeing Linux Device Tree patches are for the multiple HP EliteBook X G2q variants...</description>
+   <pubDate>Mon, 30 Nov 2026 18:20:20 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Miracle-WM 0.12 Introduces Official Support For Rust-Based Wobbly Windows</title>
+   <link>https://www.phoronix.com/news/Miracle-WM-0.12</link>
+   <guid>https://www.phoronix.com/news/Miracle-WM-0.12</guid>
+   <description>Miracle-WM as the Wayland window manager built atop Canonical's Mir library is out with a new feature release. Nearly two decades after "wobbly windows" took off during the Compiz/Beryl days, more Wayland compositors have begun re-implementing similar functionality. With Miracle-WM 0.12 their main new feature is now officially supporting wobbly windows...</description>
+   <pubDate>Mon, 30 Nov 2026 16:49:00 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Git 2.98-rc0 Released In Nearing The Long Anticipated Git 3.0</title>
+   <link>https://www.phoronix.com/news/Git-2.98-rc0</link>
+   <guid>https://www.phoronix.com/news/Git-2.98-rc0</guid>
+   <description>Following the Git 2.56 release is now a new development release... Git 2.98-rc0! The march toward Git 3.0 is on...</description>
+   <pubDate>Mon, 30 Nov 2026 12:39:27 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>AMD Server Performance Up 200x Geo Mean &amp; 13,402x Peak In Under 20 Years: Opteron vs. 6th Gen EPYC Benchmarks</title>
+   <link>https://www.phoronix.com/review/amd-opteron-epyc-zen6</link>
+   <guid>https://www.phoronix.com/review/amd-opteron-epyc-zen6</guid>
+   <description>Last week I published benchmarks looking at how the new 6th Gen AMD EPYC &quot;Venice&quot; performance compares to the original 1st Gen EPYC &quot;Naples&quot;. That was around 12x faster on a geo mean basis while in cases like AI was as much as 133x faster. Curiosity got the best of me so I reassembled some old AMD Opteron server hardware that&#039;s nearly twenty years old to see how the AMD Opteron to EPYC 9006 performance compares these days on a modern Linux software stack.</description>
+   <pubDate>Mon, 30 Nov 2026 09:40:00 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Raspberry Pi OS Turns To Daily ISO Releases Due To All The AI-Generated Security Issues</title>
+   <link>https://www.phoronix.com/news/Raspberry-Pi-OS-Daily-ISOs</link>
+   <guid>https://www.phoronix.com/news/Raspberry-Pi-OS-Daily-ISOs</guid>
+   <description>Raspberry Pi used to issue new ISO release images every few months but due to the surge of security issues being reported across the open-source landscape due to AI/LLMs, the release images will now be updated on a daily basis. There will also be no web browser pre-seeded in the install images either to reduce the scope and footprint...</description>
+   <pubDate>Mon, 30 Nov 2026 09:25:01 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux 7.5 On Track For Landing Initial Tenstorrent Atlantis Platform Support</title>
+   <link>https://www.phoronix.com/news/Tenstorrent-Atlantis-Linux-DT</link>
+   <guid>https://www.phoronix.com/news/Tenstorrent-Atlantis-Linux-DT</guid>
+   <description>Tenstorrent Atlantis as the RISC-V platform with an eight-core Ascalon-X RVA23-compliant CPU cluster manufactured on a 12nm TSMC process with a 50 Watt TDP is on track to see mainline Linux kernel support with the upcoming Linux 7.5 kernel. The appropriate Device Tree patches for the Tenstorrent Atlantis have worked their way into the Tenstorrent "-next" branch...</description>
+   <pubDate>Mon, 30 Nov 2026 08:46:30 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>FreeRDP 3.34 Adds Experimental AV2 &amp; HEVC Codec Support</title>
+   <link>https://www.phoronix.com/news/FreeRDP-3.34-Released</link>
+   <guid>https://www.phoronix.com/news/FreeRDP-3.34-Released</guid>
+   <description>FreeRDP 3.34 is out today as a major update to this open-source Remote Desktop Protocol (RDP) implementation that works across platforms with both client and server functionality...</description>
+   <pubDate>Mon, 30 Nov 2026 07:57:46 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux 7.5 To Introduce &quot;slab_tiny&quot; Boot Option For Systems With Extremely Limited RAM</title>
+   <link>https://www.phoronix.com/news/Linux-7.5-Slab-Tiny</link>
+   <guid>https://www.phoronix.com/news/Linux-7.5-Slab-Tiny</guid>
+   <description>A few months back the "slub_tiny" boot option was proposed for systems with very limited amounts of RAM as an alternative to the existing CONFIG_SLUB_TINY Kconfig build option. That feature is now expected to be submitted for the upcoming Linux 7.5 kernel cycle...</description>
+   <pubDate>Mon, 30 Nov 2026 06:23:42 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux Patches Bring Up The Razer Edge Handheld Gaming Console</title>
+   <link>https://www.phoronix.com/news/Razer-Edge-Linux-Patches</link>
+   <guid>https://www.phoronix.com/news/Razer-Edge-Linux-Patches</guid>
+   <description>The Razer Edge is an Android-based handheld gaming console released by the gaming company backed in 2023. Razer Edge shipped with Android while now there are patches pending for the mainline Linux kernel to open it up to new Linux uses...</description>
+   <pubDate>Mon, 30 Nov 2026 06:09:10 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>LLVM/Clang Lands Missed Optimization For Old AMD Bulldozer CPUs</title>
+   <link>https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt</link>
+   <guid>https://www.phoronix.com/news/LLVM-Clang-Missed-Bulldozer-Opt</guid>
+   <description>It's taken until now to uncover and fix a missed optimization within the LLVM/Clang compiler codebase for targeting the AMD Bulldozer processors that go back 15 years. With the latest Clang code will be improved multi-threaded performance on AMD Bulldozer systems...</description>
+   <pubDate>Mon, 30 Nov 2026 05:54:03 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux 7.4-rc5 Released: &quot;Another Huge RC&quot; With All The AI Activity</title>
+   <link>https://www.phoronix.com/news/Linux-7.4-rc5-Released</link>
+   <guid>https://www.phoronix.com/news/Linux-7.4-rc5-Released</guid>
+   <description>Linux 7.4-rc5 is now available and the stable Linux 7.4 kernel release will hopefully be out in three weeks...</description>
+   <pubDate>Sun, 29 Nov 2026 17:38:25 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux Overhauls Documentation For Reporting Kernel Security Bugs</title>
+   <link>https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc</link>
+   <guid>https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc</guid>
+   <description>Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...</description>
+   <pubDate>Sun, 29 Nov 2026 16:02:56 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals</title>
+   <link>https://www.phoronix.com/news/NVDRIVER-0.1</link>
+   <guid>https://www.phoronix.com/news/NVDRIVER-0.1</guid>
+   <description>In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER is reverse engineered with the help of AI and Rust-based while promising great performance -- in some cases even better than the official NVIDIA driver -- and drop-in compatibility with NVIDIA user-space libraries and also supporting the very latest GPUs all the way back through pre-GSP NVIDIA graphics processors...</description>
+   <pubDate>Sun, 29 Nov 2026 12:58:10 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>Linux 7.4&#039;s I/O Performance Gains Shown On The System76 Thelio Prime</title>
+   <link>https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime</link>
+   <guid>https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime</guid>
+   <description>With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...</description>
+   <pubDate>Sun, 29 Nov 2026 11:30:00 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code</title>
+   <link>https://www.phoronix.com/news/AMD-GAIA-0.27</link>
+   <guid>https://www.phoronix.com/news/AMD-GAIA-0.27</guid>
+   <description>AMD released GAIA 0.27 this weekend as the newest version of their "Generative AI is Awesome" project for building AI agents on your PC whether it's Windows, Linux, or macOS...</description>
+   <pubDate>Sun, 29 Nov 2026 09:51:22 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+  <item>
+   <title>AI Fueled Fork Of Haiku OS Working On Vulkan Support</title>
+   <link>https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan</link>
+   <guid>https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan</guid>
+   <description>RenkuOS was forked from the BeOS-inspired Haiku operating system in September. Renku is leveraging AI for speeding up development of this operating system and expanding the range of hardware supported, etc. It's now working on improved Vulkan support among other activities...</description>
+   <pubDate>Sun, 29 Nov 2026 06:31:19 -0500</pubDate>
+   <dc:creator>Michael Larabel</dc:creator>
+  </item>
+</channel>
+	</rss>
