@@ -142,45 +142,65 @@ class CleanupTest {
 
     // --- Whole pages ---
 
+    /** The feed's summary of an article, as the reader has it when it downloads the page. */
+    private fun summaryOf(feed: String, charset: String, link: String): String {
+        val item = dev.r9.feed.FeedParser.parse(Encodings.decode(Fixtures.bytes(feed), charset)).items.first { it.link == link }
+        return Cleaner(link).clean(item.summaryHtml!!).plainText()
+    }
+
     @Test fun phoronixArticle() {
         val url = "https://www.phoronix.com/news/Steam-Survey-November-2026"
-        val result = Extractor.extract(Fixtures.text("phoronix-article.html"), url)
+        val result = Extractor.extract(Fixtures.text("phoronix-article.html"), url, summaryOf("phoronix.rss", "utf-8", url))
         assertEquals("Steam On Linux Use Back Above 4% During November 2026", result.title)
         assertEquals("https://www.phoronix.net/image.php?id=2026&image=steam_nov_1_med", result.leadImage)
         val blocks = Cleaner(url).clean(result.content!!, result.title)
         val text = blocks.plainText()
-        assertTrue(text.startsWith("Steam on Linux during October 2026 was just under 4% after hovering"))
+        assertTrue(text, text.startsWith("Steam on Linux during October 2026 was just under 4% after hovering"))
         assertTrue(text.endsWith("up on SteamPowered.com."))
         // No category logo, sidebar, ad slot, comment link or menu.
         for (junk in listOf("VALVE", "Latest Linux News", "freestar", "Add A Comment", "Forums", "Copyright")) assertFalse(junk, text.contains(junk))
-        // The <br><br> text became paragraphs; the three charts are pictures that open big.
+        // The <br><br> text became paragraphs; the three charts are pictures.
         val pictures = blocks.filterIsInstance<Block.Picture>()
         assertEquals(3, pictures.size)
         assertEquals("https://www.phoronix.net/image.php?id=2026&image=steam_nov_1_med", pictures[0].url)
-        assertEquals("https://www.phoronix.net/image.php?id=2026&image=steam_nov_1_lrg", pictures[0].link)
         assertEquals("Steam November OS stats", pictures[0].alt)
         assertTrue(blocks.filterIsInstance<Block.Paragraph>().size >= 5)
         assertTrue(text.contains("comes in at…98.7%"))
     }
 
+    @Test fun phoronixArticleWithoutASummary() {
+        val url = "https://www.phoronix.com/news/Steam-Survey-November-2026"
+        val result = Extractor.extract(Fixtures.text("phoronix-article.html"), url)
+        val text = Cleaner(url).clean(result.content!!, result.title).plainText()
+        assertTrue(text, text.startsWith("Steam on Linux during October 2026"))
+        assertFalse(text.contains("Latest Linux News"))
+    }
+
+    /** A real 4PDA page (scripts and styles taken out), in windows-1251: the article sits among
+     *  thirty cards of other news, each an <article itemtype=Article> of its own. */
     @Test fun fourPdaArticleInWindows1251() {
         val url = "https://4pda.to/2026/12/01/463899/honor_gotovit_k_vypusku_smartfon_s_peremennoj_diafragmoj/"
         val html = Encodings.decode(Fixtures.bytes("4pda-article.html"), null)
-        val result = Extractor.extract(html, url)
+        val result = Extractor.extract(html, url, summaryOf("4pda.rss", "windows-1251", url))
         assertEquals("Honor готовит к выпуску смартфон с переменной диафрагмой", result.title)
         val blocks = Cleaner(url).clean(result.content!!, result.title)
         val text = blocks.plainText()
-        assertTrue(text.startsWith("Складной Magic\u00A0V7 должен выйти только в\u00A0марте 2027 года"))
-        assertTrue(text.contains("с переменной диафрагмой — и это первая"))
-        assertTrue(text.contains("Других подробностей пока нет…"))
-        for (junk in listOf("Поделиться", "Telegram", "Читайте также", "Слухи о Magic V7", "Комментарии", "Популярное", "Новости")) assertFalse(junk, text.contains(junk))
+        assertTrue(text, text.startsWith("Складной Magic V7 должен выйти только в марте 2027 года"))
+        assertTrue(text, text.contains("Honor уже тестирует работу камеры с переменной диафрагмой в прототипе Magic V7"))
+        assertTrue(text, text.contains("сенсор OmniVision OVB0D размером 1/1,12 дюйма."))
+        for (junk in listOf("Самые комментируемые", "АвтоВАЗ", "Xiaomi 18 Fold", "01.12.26", "Автор:", "Honor Magic10 Pro Max", "Новости")) assertFalse(junk, text.contains(junk))
         val picture = blocks.filterIsInstance<Block.Picture>().single()
-        assertEquals("https://4pda.to/s/as6yz1MkIFn0z0kQz1fXkIRTd7O.jpg", picture.url)
-        assertEquals(780 to 439, picture.width to picture.height)
-        assertEquals(
-            Block.Table(listOf(listOf("Экран", "8,0\", 2K, 120 Гц"), listOf("Процессор", "Snapdragon 8 Elite Gen 6"), listOf("Аккумулятор", "6100 мА·ч")), header = false),
-            blocks.filterIsInstance<Block.Table>().single(),
-        )
+        assertEquals("https://4pda.to/s/as6yz2tYRwBSXapGz2NDtnkIyrdu0khOELut34.webp", picture.url)
+        assertEquals("Honor Magic7 Pro", picture.alt)
+        assertEquals(1024 to 576, picture.width to picture.height)
+    }
+
+    @Test fun withoutTheSummaryTheBestBlockStillWins() {
+        val url = "https://4pda.to/2026/12/01/463899/honor_gotovit_k_vypusku_smartfon_s_peremennoj_diafragmoj/"
+        val result = Extractor.extract(Encodings.decode(Fixtures.bytes("4pda-article.html"), null), url)
+        val text = Cleaner(url).clean(result.content!!, result.title).plainText()
+        assertTrue(text, text.contains("Honor уже тестирует работу камеры"))
+        for (junk in listOf("Самые комментируемые", "АвтоВАЗ", "Xiaomi 18 Fold")) assertFalse(junk, text.contains(junk))
     }
 
     @Test fun genericPageByScoring() {

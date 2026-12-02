@@ -2,7 +2,7 @@ package dev.r9.feed
 
 /** The channels R9 comes with: the two the suite's owner reads (Phoronix, 4PDA), on from the
  *  start, and the five main news sites of five countries, off until switched on. Every URL was
- *  checked to serve a live feed (December 2026); a site that moves its feed only needs this list
+ *  checked to serve a live feed from the phone (December 2026); a site that moves its feed only needs this list
  *  changed, since a channel is kept by its [Channel.id], not its URL. */
 object Catalog {
 

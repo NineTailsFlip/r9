@@ -12,8 +12,9 @@ import dev.r9.text.Encodings
 import dev.r9.text.Extractor
 import dev.r9.text.textLength
 
-/** Downloads an article's own page and keeps the part [Extractor] finds, for feeds that give
- *  only a summary. Multi-page articles (Phoronix reviews) are joined, up to [MAX_PAGES]. */
+/** Downloads an article's own page and keeps the part [Extractor] finds — anchored on the
+ *  feed's summary — for feeds that give only a summary. Multi-page articles are joined, up to
+ *  [MAX_PAGES]. */
 object PageFetcher {
     private const val MAX_PAGES = 12
 
@@ -48,7 +49,7 @@ object PageFetcher {
             when (val result = Http.get(url, accept = "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5")) {
                 is Http.Result.Ok -> {
                     val html = Encodings.decode(result.bytes, result.charset)
-                    val extracted = Extractor.extract(html, result.finalUrl)
+                    val extracted = Extractor.extract(html, result.finalUrl, article.summary.takeIf { count == 0 })
                     if (count == 0) {
                         firstUrl = result.finalUrl
                         lead = extracted.leadImage

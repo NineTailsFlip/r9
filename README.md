@@ -20,9 +20,10 @@ P9, M9): one column on black, a numbered `*` menu and a hint bar. It is part of
   channels import and export as OPML, folders becoming groups.
 - **Its own reader:** the article is drawn natively in the Nine look, not shown as a web page.
   When a feed carries only a summary (Phoronix, 4PDA and most news sites), R9 downloads the
-  article's page and keeps just the article: by the site's own markup for the sites it knows,
-  else by scoring the page's blocks the way reading modes do. Multi-page Phoronix reviews are
-  joined into one.
+  article's page and keeps just the article, with one algorithm for every site (no rules per
+  site): the page's blocks are scored the way reading modes do, and the feed's own summary
+  anchors the choice — the article is the block that holds it, so a page full of other news
+  cards can't win by size. Multi-page articles are joined into one.
 - **Text put right before it's shown:** the right encoding whatever the server claims (4PDA's
   windows-1251 too), text that was decoded wrongly upstream repaired ("РџСЂРёРІРµС‚" → "Привет"),
   entities escaped twice decoded, ads, scripts, share bars, "read more" and "Читать далее" links,

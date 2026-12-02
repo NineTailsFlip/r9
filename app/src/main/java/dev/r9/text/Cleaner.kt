@@ -277,6 +277,9 @@ class Cleaner(private val baseUrl: String?) {
         val h = dimension(img, "height")
         if ((w in 1..2) || (h in 1..2)) return true
         if ((w in 1..32 && h in 1..32) || img.hasClass("emoji") || img.hasClass("wp-smiley")) return true
+        // Icons and logos (a category's badge beside the text) are declared this small; a picture
+        // that belongs to the article is bigger.
+        if (w in 1..100 && h in 1..100) return true
         val src = img.attr("src").lowercase()
         return TRACKING_IMAGE.containsMatchIn(src)
     }
@@ -351,7 +354,7 @@ class Cleaner(private val baseUrl: String?) {
                 is Block.Paragraph -> {
                     val text = block.inlines.plainText().trim()
                     if (JUNK_PARAGRAPH.matches(text)) continue
-                    if (out.isEmpty() && title != null && normalizeForCompare(text) == title) continue
+                    if ((out.isEmpty() || block.kind == Block.Paragraph.Kind.CAPTION) && title != null && normalizeForCompare(text) == title) continue
                     if (isLinkList(block) && RELATED.containsMatchIn(text)) continue
                 }
                 is Block.Heading -> {
@@ -397,13 +400,13 @@ class Cleaner(private val baseUrl: String?) {
             "(^|[\\s_-])(share|sharing|social|socials|related|recommend\\w*|advert\\w*|ads?|adv|adfox|banner|promo|" +
                 "subscribe|subscription|newsletter|comments?|disqus|sidebar|breadcrumbs?|rating|cookie\\w*|popup|modal|" +
                 "outbrain|taboola|freestar|leaderboard|sponsor\\w*|yandex_rtb|reklama|paywall|signup|read-?more|" +
-                "more-news|also-read|see-also|widget|toolbar|print-only|sr-only|visually-hidden|byline|author-box|tags)([\\s_-]|$)",
+                "more-news|also-read|see-also|widget|toolbar|print-only|sr-only|visually-hidden|byline|author-box|tags|meta|footer)([\\s_-]|$)",
         )
         // A wrapper named "article-tags-and-body" or "has-ads-but-content" must not take the text
         // with it.
         private val KEEP_NAMES = Regex("(^|[\\s_-])(content|article-?body|entry-content|post-content|articlebody|text)([\\s_-]|$)")
 
-        private val TRACKING_IMAGE = Regex("feedburner|/pixel|pixel\\.|doubleclick|mc\\.yandex|counter|/stat/|tracking|beacon|/ads?/|analytics|gravatar\\.com/avatar|/assets/categories/")
+        private val TRACKING_IMAGE = Regex("feedburner|/pixel|pixel\\.|doubleclick|mc\\.yandex|counter|/stat/|tracking|beacon|/ads?/|analytics|gravatar\\.com/avatar")
 
         private val JUNK_LINK_TEXT = Regex(
             "(?iu)(read more|read the full (article|story)|continue reading|full story|подробнее|читать (далее|дальше|полностью)|" +
@@ -497,10 +500,8 @@ class Cleaner(private val baseUrl: String?) {
             }
         }
 
-        /** The bigger picture a link around a picture points to, if it is one: an image file, or
-         *  Phoronix's image viewer page, whose image is at phoronix.net. */
+        /** The bigger picture a link around a picture points to, if it is an image file. */
         fun fullImageUrl(url: String): String? {
-            if ("phoronix.com/image-viewer.php" in url) return url.replace(Regex("https?://(www\\.)?phoronix\\.com/image-viewer\\.php"), "https://www.phoronix.net/image.php")
             val path = url.substringBefore('?').lowercase()
             val image = path.endsWith(".jpg") || path.endsWith(".jpeg") || path.endsWith(".png") || path.endsWith(".webp") || path.endsWith(".gif")
             return if (image) url else null
